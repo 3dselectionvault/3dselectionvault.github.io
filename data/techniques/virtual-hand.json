@@ -146,6 +146,14 @@
     {
       "publication": "bergstrom-2021-evaluate",
       "role": "surveyed"
+    },
+    {
+      "publication": "wagner-2021-handray",
+      "role": "evaluated"
+    },
+    {
+      "publication": "pfeiffer-2015-ems",
+      "role": "evaluated"
     }
   ],
   "relationships": [

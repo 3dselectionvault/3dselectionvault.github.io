@@ -1,0 +1,89 @@
+{
+  "id": "seamless-hand-ray",
+  "name": "Seamless Hand + Ray",
+  "aliases": [],
+  "year": 2021,
+  "summary": "Virtual hand and virtual ray pointer available at the same time with no explicit mode switch: users touch and grab nearby data with their virtual hands, while rays from their index fingertips point at distant data, choosing per action.",
+  "howItWorks": "Ray pointers are always visible from the index fingertips of both hands (Oculus Touch controllers), and hand operations are the default: tapping with the virtual fingertip inspects a point, a quick double-tap selects a trajectory, and squeezing all triggers grabs, stretches or rotates the data. Touching a button or pressing only the inner trigger brings up the controller model and ray actions, such as dragging data with the inner trigger, reeling the ray with the thumbstick, and filtering or marking with buttons. Each hand can act independently, e.g. one hand grabbing while the other's ray inspects. In a study with 15 participants on space-time cube trajectory tasks, the combined mode cut completion time by 23% for the most demanding task compared with virtual hand only, at the cost of a 5% lower success rate; 9 of 15 participants preferred it, and they mostly chose buttons for filtering and marking.",
+  "advantages": [
+    "Users pick the better metaphor per action without switching modes.",
+    "Reaches both near and distant data."
+  ],
+  "limitations": [
+    "Slightly lower success rate than virtual hand alone.",
+    "Designed for immersive analytics; selection is one part of a broader manipulation set."
+  ],
+  "primaryTask": "selection",
+  "tasks": [
+    "selection"
+  ],
+  "attributes": {
+    "environment": [
+      "vr"
+    ],
+    "selectionTool": [
+      "point",
+      "ray"
+    ],
+    "toolOrigin": [
+      "hand"
+    ],
+    "motorVisualSpace": [
+      "direct"
+    ],
+    "disambiguation": [
+      "none"
+    ],
+    "inputModality": [
+      "controller"
+    ],
+    "confirmation": [
+      "gesture",
+      "button"
+    ],
+    "targetDistance": [
+      "near",
+      "far"
+    ],
+    "handlesOcclusion": [
+      "no"
+    ]
+  },
+  "tags": [
+    "Hybrid",
+    "Immersive analytics",
+    "Bimanual"
+  ],
+  "publications": [
+    {
+      "publication": "wagner-2021-handray",
+      "role": "introduced"
+    }
+  ],
+  "relationships": [
+    {
+      "technique": "virtual-hand",
+      "type": "compared-with",
+      "note": "Faster than virtual hand only on the hardest task; slightly lower success.",
+      "source": "wagner-2021-handray"
+    },
+    {
+      "technique": "raycasting",
+      "type": "compared-with",
+      "note": "Compared with ray pointer only.",
+      "source": "wagner-2021-handray"
+    },
+    {
+      "technique": "virtual-hand",
+      "type": "related",
+      "note": "Combines virtual hand and ray pointer without a mode change."
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "notes": "Coded from the TVCG full text; suggested by Wolfgang Stuerzlinger as, to his knowledge, the first seamless combination of virtual hand and raycasting without an explicit mode change. Motor-visual space allows one value; coded direct for the hand part, but rays act remotely.",
+    "uncertain": [
+      "motorVisualSpace"
+    ]
+  }
+}

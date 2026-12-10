@@ -55,6 +55,11 @@
       "technique": "hierarchical-rectangle-selection",
       "type": "related",
       "note": "From the same paper."
+    },
+    {
+      "technique": "implicit-group-selection",
+      "type": "extends",
+      "note": "Extended version of the constraint-based group selection in Stuerzlinger & Smith 2002 (per the authors)."
     }
   ],
   "review": {

@@ -1,0 +1,74 @@
+{
+  "id": "implicit-group-selection",
+  "name": "Constraint-Based Implicit Group Selection",
+  "aliases": [],
+  "year": 2002,
+  "summary": "Selecting a group without explicit multi-selection: objects that rest on or are attached to the selected object come with it through scene constraints, groups form when similar objects are placed side by side, and dragging an object pushes along everything in contact in that direction.",
+  "howItWorks": "In the MIVE desktop system, objects attach through constraint areas, so moving an object moves all objects it supports. Objects with 'dual' constraints group automatically by proximity and similarity when moved next to each other, and two groups merge the same way. To split, the user selects an object and drags it: all objects in contact in the direction of motion (within about 90° plus a tolerance) are selected with it. Drag-add and random drag-add create many objects in one drag. With 8 participants on creating, splitting and merging a 3×3 block of chairs, the grouping mode was 1.6 times faster overall than without it (1.8× for splitting, 2.3× for merging).",
+  "advantages": [
+    "Groups follow how people perceive arrangements, with no extra selection step.",
+    "Splitting and merging are a single drag."
+  ],
+  "limitations": [
+    "Depends on objects having suitable constraints.",
+    "Desktop mouse prototype; little feedback when a group forms."
+  ],
+  "primaryTask": "selection",
+  "tasks": [
+    "selection"
+  ],
+  "attributes": {
+    "environment": [
+      "desktop"
+    ],
+    "selectionTool": [
+      "point"
+    ],
+    "toolOrigin": [
+      "screen"
+    ],
+    "motorVisualSpace": [
+      "offset"
+    ],
+    "disambiguation": [
+      "heuristic"
+    ],
+    "inputModality": [
+      "mouse"
+    ],
+    "confirmation": [
+      "button"
+    ],
+    "targetDistance": [
+      "near"
+    ],
+    "handlesOcclusion": [
+      "no"
+    ]
+  },
+  "tags": [
+    "Group selection",
+    "Constraints",
+    "3D modeling"
+  ],
+  "publications": [
+    {
+      "publication": "stuerzlinger-2002-groups",
+      "role": "introduced"
+    }
+  ],
+  "relationships": [
+    {
+      "technique": "gravitational-group-selection",
+      "type": "related",
+      "note": "Gravitational Group Selection (Oh et al. 2006) extends this technique."
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "notes": "Coded from the IEEE VR 2002 full text; suggested by Wolfgang Stuerzlinger, who notes the paper is framed as manipulation but contains an implicit group selection technique. Desktop prototype with a 2D mouse.",
+    "uncertain": [
+      "motorVisualSpace"
+    ]
+  }
+}

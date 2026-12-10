@@ -1,0 +1,81 @@
+{
+  "id": "virtual-hand-ems-feedback",
+  "name": "Virtual Hand with EMS Feedback",
+  "aliases": [
+    "EMS feedback pointing"
+  ],
+  "year": 2015,
+  "summary": "3D virtual-hand pointing where touching a target is signalled through the body: electrical muscle stimulation (or a fingertip vibration motor) is active while the fingertip cursor is inside the target.",
+  "howItWorks": "A small cross cursor sits just above an optically tracked sleeve on the index finger; while it is inside a target, electrodes on the forearm extensor stimulate the finger (EMS) or a vibration motor under the fingertip vibrates, and the user clicks a button held in the other hand to select. On a head-tracked stereo projection screen, a 3D Fitts' task with 12 participants compared EMS, vibration, visual highlighting and no feedback: all three feedback types reduced errors versus none (11.3% EMS, 9.8% vibration, 10.5% visual, 15.3% none); only visual feedback was also significantly faster with higher throughput than none. Users accepted both haptic methods.",
+  "advantages": [
+    "Gives feedback without visual clutter, which could help for occluded targets.",
+    "EMS was felt to have low delay."
+  ],
+  "limitations": [
+    "EMS sometimes pushed the finger out of the target.",
+    "Needs per-user calibration of stimulation intensity."
+  ],
+  "primaryTask": "selection",
+  "tasks": [
+    "selection"
+  ],
+  "attributes": {
+    "environment": [
+      "projection"
+    ],
+    "selectionTool": [
+      "point"
+    ],
+    "toolOrigin": [
+      "hand"
+    ],
+    "motorVisualSpace": [
+      "direct"
+    ],
+    "disambiguation": [
+      "none"
+    ],
+    "inputModality": [
+      "hand"
+    ],
+    "confirmation": [
+      "button"
+    ],
+    "targetDistance": [
+      "near"
+    ],
+    "handlesOcclusion": [
+      "no"
+    ]
+  },
+  "tags": [
+    "Haptic feedback",
+    "EMS",
+    "Fitts' law"
+  ],
+  "publications": [
+    {
+      "publication": "pfeiffer-2015-ems",
+      "role": "introduced"
+    }
+  ],
+  "relationships": [
+    {
+      "technique": "virtual-hand",
+      "type": "extends",
+      "note": "Adds EMS or vibration feedback on target contact.",
+      "source": "pfeiffer-2015-ems"
+    },
+    {
+      "technique": "virtual-hand",
+      "type": "compared-with",
+      "note": "Compared with visual feedback and no feedback.",
+      "source": "pfeiffer-2015-ems"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "notes": "Coded from the 3DUI 2015 full text; suggested by Wolfgang Stuerzlinger as the first 3D selection technique with EMS-based feedback. A shorter CHI 2015 extended abstract (3D Virtual Hand Selection with EMS and Vibration Feedback) also exists. Vibration feedback is described here as a variant rather than a separate entry.",
+    "uncertain": []
+  }
+}

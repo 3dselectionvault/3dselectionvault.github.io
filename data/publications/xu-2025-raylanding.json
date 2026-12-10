@@ -1,0 +1,19 @@
+{
+  "id": "xu-2025-raylanding",
+  "title": "Predicting Ray Pointer Landing Poses in VR Using Multimodal LSTM-Based Neural Networks",
+  "authors": [
+    "Wenxuan Xu",
+    "Yushi Wei",
+    "Xuning Hu",
+    "Wolfgang Stuerzlinger",
+    "Yuntao Wang",
+    "Hai-Ning Liang"
+  ],
+  "year": 2025,
+  "venue": "IEEE Conference on Virtual Reality and 3D User Interfaces (VR 2025)",
+  "doi": "10.1109/VR59515.2025.00034",
+  "url": "https://doi.org/10.1109/VR59515.2025.00034",
+  "type": "paper",
+  "citation": null,
+  "bibtex": null
+}

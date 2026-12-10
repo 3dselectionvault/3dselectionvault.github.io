@@ -236,6 +236,14 @@
     {
       "publication": "bergstrom-2021-evaluate",
       "role": "surveyed"
+    },
+    {
+      "publication": "wagner-2021-handray",
+      "role": "evaluated"
+    },
+    {
+      "publication": "xu-2025-raylanding",
+      "role": "evaluated"
     }
   ],
   "relationships": [

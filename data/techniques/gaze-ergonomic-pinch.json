@@ -1,0 +1,82 @@
+{
+  "id": "gaze-ergonomic-pinch",
+  "name": "Gaze + Ergonomic Pinch",
+  "aliases": [],
+  "year": 2021,
+  "summary": "Eye-gaze pointing confirmed by a pinch made in a comfortable pose: the hand-tracker sits below the headset, so users pinch with the arm low and the elbow near the body instead of raising the hand into view.",
+  "howItWorks": "Users look at the target and pinch thumb and index finger to select. A Leap Motion mounted below the HTC Vive Pro Eye headset tracks the hand held low in front of the body, palm facing sideways or angled about 45° to the floor, with the other fingers open; holding the pinch while moving the gaze counts as one action, and each detected pinch gives auditory feedback. In an ISO 9241-411 Fitts' task with 12 participants, pinch did not differ significantly from a controller button click in time, errors or throughput, and both had higher throughput than 300 ms dwell (which had the fewest errors).",
+  "advantages": [
+    "As efficient as a button click without holding a controller.",
+    "Lower-arm pose avoids raising the hand into the headset's view."
+  ],
+  "limitations": [
+    "Pinch detection depends on the tracker's view of a low hand.",
+    "Tested only on a Fitts' task with targets at one depth."
+  ],
+  "primaryTask": "selection",
+  "tasks": [
+    "selection"
+  ],
+  "attributes": {
+    "environment": [
+      "vr"
+    ],
+    "selectionTool": [
+      "ray"
+    ],
+    "toolOrigin": [
+      "eye"
+    ],
+    "motorVisualSpace": [
+      "remote"
+    ],
+    "disambiguation": [
+      "none"
+    ],
+    "inputModality": [
+      "gaze",
+      "hand"
+    ],
+    "confirmation": [
+      "pinch"
+    ],
+    "targetDistance": [
+      "far"
+    ],
+    "handlesOcclusion": [
+      "no"
+    ]
+  },
+  "tags": [
+    "Eye tracking",
+    "Pinch",
+    "Ergonomics"
+  ],
+  "publications": [
+    {
+      "publication": "mutasim-2021-pinchclickdwell",
+      "role": "introduced"
+    }
+  ],
+  "relationships": [
+    {
+      "technique": "gaze-pinch",
+      "type": "variant-of",
+      "note": "Gaze + Pinch with the pinch tracked in a low, comfortable pose.",
+      "source": "mutasim-2021-pinchclickdwell"
+    },
+    {
+      "technique": "eye-gaze-selection",
+      "type": "compared-with",
+      "note": "Compared with gaze + click and gaze + dwell.",
+      "source": "mutasim-2021-pinchclickdwell"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "notes": "Coded from the ETRA 2021 full text; suggested by Wolfgang Stuerzlinger as the first pinch-based selection variant with the pinch in an ergonomic pose. The paper itself presents it as a comparison of pinch, click and dwell.",
+    "uncertain": [
+      "targetDistance"
+    ]
+  }
+}
