@@ -48,17 +48,15 @@
   "publications": [
     {
       "publication": "seed-argelaguet-2013",
-      "role": "surveyed",
-      "where": "Table 1, p. 123"
+      "role": "surveyed"
     },
     {
-      "publication": "legacy-paper-virtual-hand",
+      "publication": "mine-1997-proprioception",
       "role": "reference"
     },
     {
       "publication": "bowman-2004-3dui",
-      "role": "surveyed",
-      "where": "5.4.2, p. 153"
+      "role": "surveyed"
     }
   ],
   "relationships": [],

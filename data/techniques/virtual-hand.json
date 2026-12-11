@@ -58,7 +58,7 @@
   ],
   "publications": [
     {
-      "publication": "legacy-paper-virtual-hand",
+      "publication": "mine-1997-proprioception",
       "role": "reference"
     },
     {
@@ -67,23 +67,19 @@
     },
     {
       "publication": "huang-2019",
-      "role": "surveyed",
-      "where": "3.1.1"
+      "role": "surveyed"
     },
     {
       "publication": "seed-yu-2024",
-      "role": "surveyed",
-      "where": "5.1"
+      "role": "surveyed"
     },
     {
       "publication": "weise-2019",
-      "role": "surveyed",
-      "where": "Table 1"
+      "role": "surveyed"
     },
     {
       "publication": "bowman-1999-thesis",
-      "role": "surveyed",
-      "where": "5.1"
+      "role": "surveyed"
     },
     {
       "publication": "li-2018-cursoroffset",
@@ -115,13 +111,11 @@
     },
     {
       "publication": "bowman-2004-3dui",
-      "role": "surveyed",
-      "where": "5.4.3, p. 159"
+      "role": "surveyed"
     },
     {
       "publication": "spittle-2023",
-      "role": "surveyed",
-      "where": "Table 1 hand gesture (cites Özacar et al. 2017)"
+      "role": "surveyed"
     },
     {
       "publication": "looser-2007-lenses",

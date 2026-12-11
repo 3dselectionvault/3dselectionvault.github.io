@@ -51,27 +51,23 @@
   "publications": [
     {
       "publication": "seed-argelaguet-2013",
-      "role": "surveyed",
-      "where": "Table 1, p. 123"
+      "role": "surveyed"
     },
     {
-      "publication": "survey2013-ref-73",
+      "publication": "pierce-1997-imageplane",
       "role": "reference"
     },
     {
       "publication": "huang-2019",
-      "role": "surveyed",
-      "where": "3.2.1"
+      "role": "surveyed"
     },
     {
       "publication": "bowman-1999-thesis",
-      "role": "surveyed",
-      "where": "5.5"
+      "role": "surveyed"
     },
     {
       "publication": "bowman-2004-3dui",
-      "role": "surveyed",
-      "where": "5.4.2, p. 157 (sticky finger)"
+      "role": "surveyed"
     }
   ],
   "relationships": [],

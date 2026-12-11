@@ -77,6 +77,15 @@ for (const { file, data } of techniques) {
   if (data.year == null) warnings.push(`${file}: no year`);
 }
 
+// The same paper must not be stored twice: duplicate records give duplicate BibTeX keys.
+const byDoi = new Map();
+for (const { file, data } of publications) {
+  if (!data.doi) continue;
+  const doi = data.doi.trim().toLowerCase();
+  if (byDoi.has(doi)) errors.push(`${file}: same DOI as ${byDoi.get(doi)} (${data.doi}); merge the two records`);
+  else byDoi.set(doi, file);
+}
+
 const cited = new Set(techniques.flatMap((t) => (t.data.publications ?? []).map((p) => p.publication)));
 for (const { file, data } of publications)
   if (!cited.has(data.id)) warnings.push(`${file}: not linked from any technique`);
